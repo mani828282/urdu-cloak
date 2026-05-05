@@ -10,10 +10,10 @@ import pandas as pd
 import numpy as np
 warnings.filterwarnings("ignore")
 
-# ─── API KEYS — All 3 providers ─────────────────────────────
-OPENROUTER_API_KEY = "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"
-GROQ_API_KEY       = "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"
-GEMINI_API_KEY     = "AIzaSyDJNO5mLMjq2vyQtc7Fh2RS9yJbOexDUf4"
+# ─── API KEYS — Replace these with your own ─────────────────
+OPENROUTER_API_KEY = "YOUR_OPENROUTER_KEY_HERE"
+GROQ_API_KEY       = "YOUR_GROQ_KEY_HERE"
+GEMINI_API_KEY     = "YOUR_GEMINI_KEY_HERE"
 # ────────────────────────────────────────────────────────────
 
 SAVE_DIR = "/content/drive/MyDrive/UrduCloak/"  # 📁 Where results are saved
