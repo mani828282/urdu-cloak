@@ -1,0 +1,16 @@
+{
+  "n": 50,
+  "urdu_ai_success_rate": 54.0,
+  "urdu_ai_gap_mean": 0.5755,
+  "urdu_plag_evasion_rate": 100.0,
+  "urdu_tfidf_mean": 0.0,
+  "cloaked_ai_success_rate": 6.0,
+  "cloaked_ai_gap_mean": -0.2867,
+  "fnr": 11.11,
+  "cloaked_plag_evasion_rate": 100.0,
+  "cloaked_tfidf_mean": 0.2704,
+  "pearson_r_labse": -0.0598,
+  "plag_ai_r": 0.044,
+  "bertscore_mean": 0.8416,
+  "stance_divergence_mean": 0.1733
+}

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you utilize this framework, codebase, or empirical findings in your research, please cite it as below."
+authors:
+  - family-names: Rehman
+    given-names: Abdul
+    orcid: "https://orcid.org"
+title: "The Urdu Cloak: Quantifying Cultural Alignment Shifts and the Two-Layer Evasion of Plagiarism and AI Detectors in LLMs"
+version: 1.0.0
+date-released: 2025-05-15
+url: "https://github.com/mani828282/urdu-cloak"
+repository-code: "https://github.com/mani828282/urdu-cloak"
+keywords:
+  - natural-language-processing
+  - ai-safety
+  - cross-lingual-evaluation
+  - urdu-nlp
+  - llm-alignment
+  - adversarial-nlp
+  - low-resource-languages
+  - ai-detection-evasion
+  - open-science
+license: MIT
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Rehman
+      given-names: Abdul
+  title: "The Urdu Cloak: Quantifying Cultural Alignment Shifts and the Two-Layer Evasion of Plagiarism and AI Detectors in LLMs"
+  year: 2025
+  journal: "Zenodo / Research Preprint"
+  doi: "10.5281/zenodo.11188282"
+  url: "https://github.com/mani828282/urdu-cloak"
